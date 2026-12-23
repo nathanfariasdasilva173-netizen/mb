@@ -1,0 +1,15 @@
+ESTRUTURA
+mb-simulador/  index.html  styles.css  app.js  dados.js  manifest.json  sw.js  icons/  libs/xlsx.full.min.js
+
+SheetJS: já incluído (xlsx 0.18.5). Para repor: pacote npm xlsx@0.18.5, arquivo dist/xlsx.full.min.js -> libs/
+
+RODAR NO COMPUTADOR (libera instalação e offline)
+1. Abra o terminal dentro da pasta  2. python -m http.server 8000  3. Acesse http://localhost:8000
+
+PUBLICAR (atenção: o site fica acessível a quem tiver o link, inclusive dados.js)
+Netlify: app.netlify.com/drop, arraste a pasta.
+Vercel: instale a CLI (npm i -g vercel) e rode "vercel" dentro da pasta.
+GitHub Pages: crie o repositório, envie o conteúdo da pasta, Settings > Pages > Deploy from a branch > main.
+
+Ao atualizar arquivos, mude V='mb-v1' em sw.js.
+Os dados ficam no navegador de cada endereço. Faça backup em Governança antes de trocar de endereço ou computador.
